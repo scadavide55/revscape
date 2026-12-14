@@ -1,0 +1,259 @@
+REVSCAPE • Asset credits
+
+Ferrari 458 Italia by vicent091036, CC BY 4.0
+https://sketchfab.com/models/57bf6cc56931426e87494f554df1dab6
+https://creativecommons.org/licenses/by/4.0/
+GLB and ambient contact texture from https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf
+License record https://github.com/mrdoob/three.js/issues/23089
+In-game material, animation, lighting and trim changes. This independent project has no manufacturer affiliation or endorsement.
+
+Poly Haven CC0 assets https://polyhaven.com/license
+https://polyhaven.com/a/kloppenheim_06_puresky (resized)
+https://polyhaven.com/a/asphalt_02
+https://polyhaven.com/a/grass_ground
+https://polyhaven.com/a/rock_face
+https://polyhaven.com/a/old_stone_wall
+
+Vegetation sprites generated with OpenAI ImageGen.
+Barlow and Barlow Condensed by Jeremy Tribby (SIL OFL 1.1).
+Three.js (MIT), Draco decoder (Apache 2.0).
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) Barlow-ThinItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) Barlow-ExtraLight.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) Barlow-ExtraLightItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) Barlow-Light.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) Barlow-LightItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) Barlow-Regular.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) Barlow-Italic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) Barlow-Medium.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) Barlow-MediumItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) Barlow-SemiBold.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) Barlow-SemiBoldItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) Barlow-Bold.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) Barlow-BoldItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) Barlow-ExtraBold.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) Barlow-ExtraBoldItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) Barlow-Black.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) Barlow-BlackItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Revscape additions
+The two optimized Ferrari 458 meshes in compact/ and lite/ are reduced from the above CC BY 4.0 mesh using meshoptimizer and glTF Transform and re-encoded with Draco. Runtime mirror UV mapping and crash deformations. Additional OpenAI-generated plant atlas (grove).
+Additional Poly Haven CC0 materials and lighting, resized and recompressed where applicable.
+https://polyhaven.com/a/white_plaster_02
+https://polyhaven.com/a/clay_roof_tiles
+https://polyhaven.com/a/gravel_road
+https://polyhaven.com/a/coast_sand_01
+https://polyhaven.com/a/asphalt_02 (2K)
+https://polyhaven.com/a/kloppenheim_06_puresky (HDR)
+Basis Universal transcoder, Apache 2.0. See gpu/LICENSE.
+
+Vehicle audio
+Engine sounds are edited from the recordings below. Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/
+Changes: excerpts were selected, resampled, time-warped to constant engine speed, spliced into loops, filtered, level matched and compressed.
+"Ferrari 458 Speciale with F1 Exhaust FLAMES & Revs" by TvdL Films, CC BY 3.0. https://www.youtube.com/watch?v=nltPXKAN6BI
+"Ferrari F430 Scuderia Bumper Conversion w/ Fi EXHAUST" by FiExhaust, CC BY 3.0. https://www.youtube.com/watch?v=5Te9AlCfhto
+"Lamborghini Murcielago LP640 with LOUD Straight Piped Fi Exhaust" by FiExhaust, CC BY 3.0. https://www.youtube.com/watch?v=iyWtAgi6R-s
+"Porsche 991.1 Carrera 4S w/ Valvetronic Fi EXHAUST" by FiExhaust, CC BY 3.0. https://www.youtube.com/watch?v=gsoEMHYoEYI
+"Car tire squeal skid loop" by audible-edge (Tom Haigh), CC BY 3.0. https://opengameart.org/content/car-tire-squeal-skid-loop
+Traffic sounds are cut to loops, filtered, level matched and layered from these recordings:
+CC BY 3.0: "Nissan Juke" by AndCars, "Volvo V70" by Euro Buses NO, "Audi 100" by marqsNL, engine and exhaust sound, via Wikimedia Commons.
+CC BY 4.0, https://creativecommons.org/licenses/by/4.0/: "City bus MAN SG 220" engine and horn and "NSU Prinz 1200 C" horn by Work With Sounds / Technical Museum of Slovenia. "FSR Tarpan 239D" by Work With Sounds / Museum of Municipal Engineering. "Glass breaking" and "Glass breaking 3" by Gravity Sound. All via Wikimedia Commons.
+CC0: "Car Horn" by 15HPanska_Ruttner_Jan, Wikimedia Commons. "75 CC0 breaking / falling / hit sfx" by rubberduck, opengameart.org.
+The V8 combines the 458 Speciale with the F430 Scuderia, an earlier member of the same Ferrari engine family.
+The recording authors and vehicle manufacturers do not endorse this project.
+
+Scanned rocks and surface detail, Poly Haven, CC0
+https://polyhaven.com/a/rock_face_01
+https://polyhaven.com/a/rock_face_02
+https://polyhaven.com/a/namaqualand_cliff_01
+https://polyhaven.com/a/namaqualand_boulder_04
+https://polyhaven.com/a/namaqualand_boulder_03
+https://polyhaven.com/a/namaqualand_boulder_05
+https://polyhaven.com/a/rock_moss_set_01
+
+Foliage and bark, Poly Haven, CC0. Arranged by scripts/flora.js
+https://polyhaven.com/a/island_tree_01
+https://polyhaven.com/a/searsia_lucida
+https://polyhaven.com/a/jacaranda_tree
+https://polyhaven.com/a/periwinkle_plant
+https://polyhaven.com/a/flower_gazania
+https://polyhaven.com/a/pine_bark
+https://polyhaven.com/a/jolcham_oak_bark_01
+https://polyhaven.com/a/palm_tree_bark
+https://polyhaven.com/a/bark_platanus
+
+Simplified and repacked by scripts/nature.js. Normal and roughness maps come
+from the same Poly Haven textures listed above.
+
+
+Traffic vehicles
+City Compact '95 by Daniel Zhabotinsky (https://sketchfab.com/3d-models/city-compact-95-low-poly-model-122a22d210234596ad23623588d0d166), CC BY 4.0, modified
+Generic sedan 2010 by Daniel Zhabotinsky (https://sketchfab.com/3d-models/generic-sedan-2010-low-poly-model-7fd6e15785fa4aa9bfd6e31eb7c97ba6), CC BY 4.0, modified
+'80s Generic USA Station wagon by Daniel Zhabotinsky (https://sketchfab.com/3d-models/80s-generic-usa-station-wagon-low-poly-model-aa0becb6e854422596cac6b21bf79787), CC BY 4.0, modified
+Italian compact car by Daniel Zhabotinsky (https://sketchfab.com/3d-models/italian-compact-car-low-poly-model-1fc5596cd7124e4ebb2e23b1d4439fc6), CC BY 4.0, modified
+Volkswagen corrado VR6 by Daniel Zhabotinsky (https://sketchfab.com/3d-models/volkswagen-corrado-vr6-low-poly-model-2e14302c06b546b0821af441da718b68), CC BY 4.0, modified
+60s Classic American SUV by Daniel Zhabotinsky (https://sketchfab.com/3d-models/60s-classic-american-suv-low-poly-model-22015d1863d6455aa31cfd738b972c50), CC BY 4.0, modified
+80 American Sedan by Daniel Zhabotinsky (https://sketchfab.com/3d-models/80-american-sedan-low-poly-model-892b2684fb37442299bfad9222cf331c), CC BY 4.0, modified
+Old Taxicab by Daniel Zhabotinsky (https://sketchfab.com/3d-models/old-taxicab-low-poly-model-9e8f92a215784f3d8aaaaeab1bef54c4), CC BY 4.0, modified
+British van by Daniel Zhabotinsky (https://sketchfab.com/3d-models/british-van-low-poly-model-1c9a72bc6c77450194ad55c4b7ff7b5b), CC BY 4.0, modified
+Light Commercial Truck '07 by Daniel Zhabotinsky (https://sketchfab.com/3d-models/light-commercial-truck-07-low-poly-model-3be03b6a43aa41898c9ca806b8787052), CC BY 4.0, modified
+Light Box Truck by Daniel Zhabotinsky (https://sketchfab.com/3d-models/light-box-truck-low-poly-model-cbc508a5ad424d79b2f2c8a3de7e1cd3), CC BY 4.0, modified
+Generic Town Bus by own.guest (https://sketchfab.com/3d-models/generic-town-bus-14fe03d792914d51b6c6250b393c44fd), CC BY 4.0, modified
+
+Scanned plants, things and ground in public/site, Poly Haven, CC0
+https://polyhaven.com/license
+Models: fern_02, shrub_02, shrub_03, shrub_04, weed_plant_02, nettle_plant, periwinkle_plant, calathea_orbifolia_01, anthurium_botany_01, pachira_aquatica_01, grass_medium_01, grass_medium_02, jacaranda_tree, tree_small_02, dry_branches_medium_01, stone_01, rock_moss_set_01, modular_chainlink_fence, old_tyre, Barrel_01, concrete_road_barrier, rollershutter_door
+Textures: red_laterite_soil_stones, muddy_tracks, brown_mud_leaves_01, forest_leaves_02, leafy_grass, worn_corrugated_iron, rusty_corrugated_iron, corrugated_iron_03, concrete_wall_008, rusty_metal_sheet
+Simplified and packed by scripts/site/pack.js and scripts/site/materials.js.
+
+Menu music, streamed from Wikimedia Commons
+Clair de lune - Debussy, played by eldüendesüarez - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Debussy_-_Clair_de_lune.%28Piano_Performance_by_eld%C3%BCendes%C3%BCarez%29.wav
+Gymnopédie No. 1 - Satie, played by Michael Laucke - Public domain - https://commons.wikimedia.org/wiki/File:Satie_Gymnopedie_No_1_performed_by_Michael_Laucke.flac
+Gymnopédie No. 1, piano - Satie, played by Daria Baiocchi - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Satie_Gymnop%C3%A8die_n.1_DariaBaiocchi.wav
+Nocturne in E-flat, Op. 9 No. 2 - Chopin, played by Frank Lévy - Public domain - https://commons.wikimedia.org/wiki/File:Chopin_-_Nocturne_No._2_in_E-flat_major%2C_Op._9_No._2_%28Frank_Levy%29.flac
+Nocturne in D-flat, Op. 27 No. 2 - Chopin, played by Frank Lévy - Public domain - https://commons.wikimedia.org/wiki/File:Chopin_-_Nocturne_No._8_in_D-flat_major%2C_Op._27_No._2_%28Frank_Levy%29.flac
+Nocturne in B, Op. 32 No. 1 - Chopin, played by Frank Lévy - Public domain - https://commons.wikimedia.org/wiki/File:Chopin_-_Nocturne_No._9_in_B_major%2C_Op._32_No._1_%28Frank_Levy%29.flac
+Nocturne in C-sharp minor, B. 49 - Chopin, played by Frank Lévy - Public domain - https://commons.wikimedia.org/wiki/File:Chopin_-_Nocturne_No._20_in_C-sharp_minor%2C_B._49_%28Frank_Levy%29.flac
+Première Arabesque - Debussy, played by Patrizia Prati - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Claude_Debussy_-_Premi%C3%A8re_Arabesque_-_Patrizia_Prati.ogg
+Lofi music 001 - Luisalvaz - CC0 - https://commons.wikimedia.org/wiki/File:Lofi_music_001.wav
+Cloud Watching - Purrple Cat - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Purrple_Cat_-_Cloud_Watching.ogg
+Indigo Dreams - Purrple Cat - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Purrple_Cat_-_Indigo_Dreams.ogg
+It Was Just a Dream - Purrple Cat - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Purrple_Cat_-_It_Was_Just_A_Dream.ogg
+Saturday Morning - Purrple Cat - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Purrple_Cat_-_Saturday_Morning.ogg
+This Feeling - Purrple Cat - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:Purrple_Cat_-_This_Feeling.ogg
+Backed Vibes Clean - Kevin MacLeod - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Backed_Vibes_Clean.ogg
+Eastminster - Kevin MacLeod - CC BY 3.0 - https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_-_Eastminster.ogg
+
+Radio stations, streamed from the stations themselves and found through https://www.radio-browser.info
+REYFM US Rap - https://reyfm.de
+REYFM Rap Royal - https://reyfm.de
+RauteMusik JaM - https://rm.fm/jam
+I Love Hip Hop - https://ilovemusic.de
+Dash Hip-Hop - https://zeno.fm
+REYFM Hits Only - https://reyfm.de
+RauteMusik Main - https://rm.fm/main
+I Love Radio - https://ilovemusic.de
+Radio Swiss Classic - https://www.radioswissclassic.ch
+Classic FM Calm - https://www.classicfm.com/calm/
+WALM 2 - https://walmradio.com/walm2
+Classic FM NL - https://www.npoklassiek.nl
+Radio Paradise Rock - https://radioparadise.com
+RauteMusik Rock - https://rm.fm/rock
+The Music Machine - https://www.themusicmachine.co.uk
+REYFM Lo-Fi - https://reyfm.de
+I Love Chillhop - https://ilovemusic.de
+Radio Paradise Mellow - https://radioparadise.com
+NIA Lo-Fi - https://nia.nc
+Technolovers Electro House - https://technolovers.fm
+RauteMusik Club - https://rm.fm/club
+I Love Dance - https://ilovemusic.de
+Radio Swiss Jazz - https://www.radioswissjazz.ch
+SmoothJazz.com - https://www.smoothjazz.com
+WALM Classic Vinyl - https://walmradio.com/classic
+Nightride FM - https://nightride.fm
+Chillsynth - https://nightride.fm
+Synthradio - http://synth-radio.ru
+FIP Metal - https://www.radiofrance.fr/fip/radio-metal
+Badrock Hard & Heavy - https://badrockradio.net
+Bandit Metal - https://www.viaplayradio.se/banditmetal/
+Heart 80s - https://www.heart.co.uk/80s
+Only Hits Gold - https://onlyhit.us/en/radio/gold
+Oldie Antenne - https://www.oldie-antenne.de
+
+Discover page: Audius, https://audius.co

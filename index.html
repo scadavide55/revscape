@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <link rel="icon" href="data:,">
+ <title>Revscape • Costa Serena</title>
+ <!-- file entry -->
+ <script>
+ if(location.protocol==='file:'){
+   const target=new URL('./Revscape.html',location.href)
+   document.addEventListener('DOMContentLoaded',()=>{
+    if(document.body)document.body.innerHTML='<main style="background:#101820;color:white;font:18px system-ui;padding:9vw;min-height:100vh"><h1>Revscape</h1><p>Open the bundled game to drive offline.</p><p><a style="color:#ffdc42" href="./Revscape.html">Play Revscape offline</a></p><p><a style="color:#ffdc42" href="http://localhost:5173/">Play on the local server</a></p></main>'
+   })
+   location.replace(target.href)
+ }
+ </script>
+ <!-- end entry -->
+  <script type="module" crossorigin src="./assets/index-_U6y_H4u.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BXpsPfGN.css">
+</head>
+<body>
+ <div id="load">
+  <div class="splash-brand"><i></i>REVSCAPE</div>
+  <div class="load-tip"><small>Driver tip <b id="tipIndex"></b></small><p id="tip">Open the world map to jump to any road.</p></div>
+  <div class="load-meter"><span role="status">Starting engine…</span><button hidden>Retry</button><progress aria-label="Game startup" max="6" value="0"></progress></div>
+ </div>
+ <canvas id="view"></canvas>
+ <div id="app"></div>
+</body></html>

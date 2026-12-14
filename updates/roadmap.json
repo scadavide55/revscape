@@ -1,0 +1,8 @@
+{
+ "groups": [
+  { "title": "In progress", "items": ["Higher quality boats, containers, cranes, lamps and shop fronts", "Smoother driving on Extreme and Cinematic", "More for the career: dealers and garages in the world, more kinds of events"] },
+  { "title": "Planned", "items": ["More cars with interiors and their own sounds", "Stunt jumps and things to collect", "Custom races and a race creator", "Controller vibration and adaptive triggers where browsers allow them", "Photo mode"] },
+  { "title": "After Early Access", "items": ["Multiplayer: Online Free Roam, Private Lobbies, Multiplayer Races and Convoys"] },
+  { "title": "Being explored", "items": ["A mode for crash physics", "Temporal upscaling for higher frame rates"] }
+ ]
+}

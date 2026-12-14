@@ -1,0 +1,406 @@
+{
+ "entries": [
+  {
+   "version": "0.9.0 Early Access Preview",
+   "date": "2026-12-14",
+   "items": [
+    {
+     "kind": "Improved",
+     "text": "Traffic finds its way round wrecks, parked cars and jams. Drivers wait for a gap, back up when they are too close and turn round when the whole road is blocked."
+    },
+    {
+     "kind": "Fixed",
+     "text": "Black dots on the windows and paint of other cars. Wheels that stood crooked are straight, and distant cars keep their shape."
+    },
+    {
+     "kind": "Fixed",
+     "text": "The small map follows the car again."
+    },
+    {
+     "kind": "New",
+     "text": "Every car has its own engine, gearbox and driven wheels, in Free Roam and in the career. Choose any of the eight cars in the Free Roam garage, each with its own setup. The display always names the mode you are in."
+    },
+    {
+     "kind": "New",
+     "text": "Safer saves with a backup. Older saves are taken over, and Free Roam progress can be exported and imported in Settings."
+    },
+    {
+     "kind": "Overhauled",
+     "text": "Every vehicle is a solid body with its own weight, size and tires. Tires share their grip between braking and steering, cars roll, pitch, jump and land by themselves, and wheels turn one by one."
+    },
+    {
+     "kind": "Overhauled",
+     "text": "Crashes. Bodywork folds and takes the energy, parts come off, glass breaks, and walls, rails, trucks and the player's car are solved together. Nothing is hit any more that is only above or below you."
+    },
+    {
+     "kind": "Overhauled",
+     "text": "Damage you can see. The bodywork folds where it was hit, as deep as the energy of the hit, on your car and on all traffic. Hoods buckle, bumpers bend, doors dent, wheels are pushed back, glass cracks from one point and a hard frontal hit springs the hood of the 458 open."
+    },
+    {
+     "kind": "New",
+     "text": "Damage you can feel, in the mode Simulation. Engine, radiator, gearbox, steering, suspension, wheels and tires suffer from hits near them: the engine overheats without coolant, a bent wheel pulls to one side, tires lose air. The display names what is broken."
+    },
+    {
+     "kind": "Changed",
+     "text": "Settings has three damage modes, Disabled, Cosmetic and Simulation. Cosmetic stays the default. Older choices are kept."
+    },
+    {
+     "kind": "Fixed",
+     "text": "On Potato and Low the car had black lines and blotches in its paint."
+    },
+    {
+     "kind": "Changed",
+     "text": "Drifts are held by countersteering. How far you steer decides the angle."
+    },
+    {
+     "kind": "Changed",
+     "text": "Traffic drives the same at every frame rate."
+    },
+    {
+     "kind": "Fixed",
+     "text": "Full throttle on full lock hardly moved the car."
+    },
+    {
+     "kind": "Fixed",
+     "text": "Wheels found grip in deep water."
+    },
+    {
+     "kind": "Fixed",
+     "text": "Trees and rocks stopped appearing on computers below 50 FPS."
+    },
+    {
+     "kind": "Fixed",
+     "text": "The picture could break after a crash on Extreme."
+    },
+    {
+     "kind": "Changed",
+     "text": "R looks farther for a free place, also away from traffic, and tells you if there is none."
+    },
+    {
+     "kind": "Overhauled",
+     "text": "Light and reflections on Extreme and the new Cinematic preset. Light bounces between surfaces, corners and contacts are shaded, wet ground and paint mirror what stands around them, and the exposure follows the scene."
+    },
+    {
+     "kind": "New",
+     "text": "Cinematic, a preset above Extreme for strong graphics cards."
+    },
+    {
+     "kind": "",
+     "text": "New on Extreme: scanned grass, ferns, herbs, ground, verges and wet dirt tracks across the whole country."
+    },
+    {
+     "kind": "",
+     "text": "New on Ultra and above: houses have real window frames, shutters, balconies, cornices, gutters, doors and awnings near the car, and their windows lie inside the wall."
+    },
+    {
+     "kind": "New",
+     "text": "A weathered yard at the end of a muddy track near Marina di Zafara."
+    },
+    {
+     "kind": "New",
+     "text": "Traffic has engines, tires and horns you can hear."
+    },
+    {
+     "kind": "New",
+     "text": "Career. Start with 6,500 euros, buy a used car, race four series on roads all over the country, earn prizes, upgrade, repair, sell and sign sponsors. Eight cars with their own weight, power and grip. Three save slots with backups, export and import. The sandbox stays free and separate. Press K."
+    },
+    {
+     "kind": "Changed",
+     "text": "In a race, R returns you to the road and the race goes on."
+    },
+    {
+     "kind": "Changed",
+     "text": "Choosing a place on the map shows the way there, on the map and while driving. Fast travel is a separate button that asks once more."
+    },
+    {
+     "kind": "New",
+     "text": "Community and updates in the pause menu, with this list, news, a roadmap and the credits."
+    },
+    {
+     "kind": "New",
+     "text": "A main menu with Continue, Free Roam, Career, Multiplayer, Garage, Settings, Community, News & Updates and Credits. The game no longer drops you straight onto the road."
+    },
+    {
+     "kind": "New",
+     "text": "Continue brings you back to the place and mode you left."
+    },
+    {
+     "kind": "New",
+     "text": "Arrow keys and the left stick work in every menu."
+    },
+    {
+     "kind": "New",
+     "text": "A first look at what multiplayer will bring. It is not playable yet."
+    },
+    {
+     "kind": "Fixed",
+     "text": "Stone walls, guardrails, pavements and bridge slabs were hollow at their ends or from behind. They are solid now."
+    },
+    {
+     "kind": "",
+     "text": "New on Ultra and above: rooms behind the windows of houses and shops, lit at night."
+    },
+    {
+     "kind": "New",
+     "text": "Real sailing yachts in the bay and proper street lamps replace the simple shapes."
+    },
+    {
+     "kind": "Improved",
+     "text": "Extreme and Ultra draw far fewer hidden house parts in towns. Marenza went from more than 20 to about 4 million triangles per picture."
+    },
+    {
+     "kind": "Fixed",
+     "text": "The offline edition did not start, because it lacked the new country."
+    },
+    {
+     "kind": "New",
+     "text": "Skill chains. Drifts, clean corners, speed, jumps, off-road driving and near misses add up and multiply. A crash loses what is not banked. Points raise your driver level and lock nothing."
+    },
+    {
+     "kind": "New",
+     "text": "31 speed zones and 16 drift zones across the country, with flags in the world, marks on the map and three stars each."
+    },
+    {
+     "kind": "New",
+     "text": "Races against five cars on every event, and a sprint from wherever you are to a nearby town. Opponents follow the same roads and never get extra speed for being behind."
+    },
+    {
+     "kind": "New",
+     "text": "A progress page with records and what is left to find in each region. Press J."
+    },
+    {
+     "kind": "New",
+     "text": "Music. Live radio in ten genres, a searchable catalog of independent artists, your own files, favorites, and calm music in the menus. N opens it, B skips."
+    }
+   ]
+  },
+  {
+   "version": "Development",
+   "date": "2026-12-13",
+   "items": [
+    {
+     "kind": "New",
+     "text": "Real 3D trees, bushes, ferns and flowers replace the flat pictures. About 20 species, chosen by climate, height and water."
+    },
+    {
+     "kind": "New",
+     "text": "One wind moves trees, bushes and grass together, with gusts that cross the land. Passing cars push plants aside."
+    },
+    {
+     "kind": "Fixed",
+     "text": "Curbs no longer flicker. Red and white blocks were drawn on top of each other. Depth is also more precise at long distances."
+    },
+    {
+     "kind": "Changed",
+     "text": "R returns a repaired car to the nearest road, in its lane and facing the way you were going. It never happens by itself."
+    },
+    {
+     "kind": "Overhauled",
+     "text": "Simcade handling. About 1.5 to 1.7 g on dry asphalt instead of 1.2, key reversals in 50 to 75 ms at 80 km/h and above, and almost no nose overshoot (11 percent at 240 km/h, before 52)."
+    },
+    {
+     "kind": "Overhauled",
+     "text": "The chase camera. The car now turns inside the picture and the view follows, instead of the world turning around a fixed car."
+    },
+    {
+     "kind": "Improved",
+     "text": "Loose shoulders keep more grip, so two wheels off the asphalt no longer throw the car."
+    },
+    {
+     "kind": "Changed",
+     "text": "Drifting is a choice. The handbrake starts it, power and steering hold it at an angle you control, and letting go ends it."
+    },
+    {
+     "kind": "Fixed",
+     "text": "70 percent of the trees away from roads, and parts of many rocks, could be driven through. Every drawn trunk and rock now stops the car."
+    },
+    {
+     "kind": "Improved",
+     "text": "Real boulder scans in natural groups replace stretched cliff pieces."
+    },
+    {
+     "kind": "Improved",
+     "text": "Keyboard steering answers far sooner. The front wheels were held inside a 6 degree grip window below about 90 km/h, which made the rack feel dead; that window now opens up in towns and closes again on steep loose climbs. At 40 km/h the car reaches most of its turn in 83 ms instead of 142."
+    },
+    {
+     "kind": "New",
+     "text": "Three summits to climb to without any road: Rifugio del Corno (376 m), Antenna del Corno and Belvedere del Corno. They appear on discovery like the other landmarks."
+    },
+    {
+     "kind": "Improved",
+     "text": "Steering answers sooner at 60 to 130 km/h, and the nose settles on the line instead of swinging past it."
+    },
+    {
+     "kind": "Improved",
+     "text": "Grass, mud, sand, snow and shallow water hold the tires better, so leaving the road no longer feels like ice."
+    },
+    {
+     "kind": "Improved",
+     "text": "The world stops building scenery during a frame that is already slow, which removes a stutter while new ground streams in."
+    },
+    {
+     "kind": "New",
+     "text": "Real flight over crests, ramps and cliff edges. The car keeps its momentum and attitude in the air, gravity brings it down, the suspension compresses on landing and a hard landing damages the body. Tires, engine and driving aids do nothing while the wheels are off the ground."
+    },
+    {
+     "kind": "New",
+     "text": "Wilderness everywhere. Trees, shrubs and boulders stream around the car by world position, kilometres from any road, with solid trunks and rocks. Forests follow the same climate as the regions, with clearings and thickets."
+    },
+    {
+     "kind": "New",
+     "text": "The car's contact shade now stays on the ground below it, spreading and fading as it gets airborne."
+    },
+    {
+     "kind": "Improved",
+     "text": "The road surface, shoulders and terrain are one contact model, so a car can drive off a road, a bridge or a crest without being snapped back."
+    },
+    {
+     "kind": "",
+     "text": "Leave open verges and drive on terrain with per-wheel grip. Use reset to recover manually from deep water."
+    },
+    {
+     "kind": "New",
+     "text": "Six timed events, ten landmarks to discover and twelve speed traps."
+    },
+    {
+     "kind": "New",
+     "text": "Distinct regions, landmarks and a coast road beside the sea on the first mainland."
+    },
+    {
+     "kind": "New",
+     "text": "Engine sound from real recordings for the Ferrari V8, a Lamborghini V12 and a Porsche flat-six."
+    },
+    {
+     "kind": "New",
+     "text": "Motion blur on Ultra and Extreme, interior views behind windows, lit landmarks at night."
+    },
+    {
+     "kind": "New",
+     "text": "Choice of Simcade or Simulation handling, and steering assistance per input device."
+    },
+    {
+     "kind": "Improved",
+     "text": "Steering and stability. The car slides far less at full lock."
+    },
+    {
+     "kind": "Improved",
+     "text": "Ambient occlusion, bloom, sun shafts, cascaded shadows, terrain, rock, grass, ocean, sky and fog."
+    },
+    {
+     "kind": "Improved",
+     "text": "Car paint and a soft shadow that keeps the car on the road."
+    },
+    {
+     "kind": "Improved",
+     "text": "Acceleration now accounts for the weight of spinning parts. 0 to 100 km/h in 3.4 s, like the real car."
+    },
+    {
+     "kind": "Improved",
+     "text": "Phone layouts for the map and event list."
+    },
+    {
+     "kind": "Improved",
+     "text": "The car's shadow. Small dark contacts under the tires and a faint shade under the body replace the black cloud. The Low preset now shows a shadow that follows the sun."
+    },
+    {
+     "kind": "Improved",
+     "text": "Steering answers faster on every device, most of all on keyboard in slow corners. Direction changes and recovery are quicker, and the chase camera follows sooner."
+    },
+    {
+     "kind": "Fixed",
+     "text": "The rear license plate drifted up to 7 cm from the body when the car leaned. It now stays on the body and follows dents."
+    },
+    {
+     "kind": "Fixed",
+     "text": "Touch controls were almost invisible, which made the game unplayable on phones."
+    },
+    {
+     "kind": "Fixed",
+     "text": "Memory grew by about 5 MB per second while driving."
+    },
+    {
+     "kind": "Fixed",
+     "text": "Firefox ran at half speed because of blurred buttons."
+    },
+    {
+     "kind": "Fixed",
+     "text": "The single-file offline edition did not start."
+    },
+    {
+     "kind": "",
+     "text": "Bollards, chevrons and snow markers fall when struck. Guardrails, trunks, rocks, lamp posts and buildings can now deflect and damage the car."
+    },
+    {
+     "kind": "",
+     "text": "Moved misplaced scenery off junctions, the runway and the island bridge entrance."
+    },
+    {
+     "kind": "",
+     "text": "Keyboard and touch steering help now keeps the front tires from scrubbing away speed on steep dirt climbs."
+    },
+    {
+     "kind": "",
+     "text": "Known issues: the sound has not been judged by ear by a developer. Real phones, Safari and physical controllers are not tested. No electric car or turbo sounds."
+    },
+    {
+     "kind": "",
+     "text": "Traffic: twelve kinds of vehicles with different drivers, indicators, brake lights and traffic lights. Density can be set or turned off."
+    },
+    {
+     "kind": "",
+     "text": "Steep faces stop the car instead of launching it. Rough ground no longer bounces it like a trampoline."
+    },
+    {
+     "kind": "",
+     "text": "The speedometer shows the real speed in the air and on slopes."
+    },
+    {
+     "kind": "",
+     "text": "Damage is cosmetic by default. The other modes are in Settings, Controls."
+    },
+    {
+     "kind": "",
+     "text": "The height step near Monte Stella that trapped the car is gone."
+    },
+    {
+     "kind": "",
+     "text": "The picture is drawn at full resolution by default. Adaptive resolution is optional, aims at 60 FPS and never goes below 75 %."
+    },
+    {
+     "kind": "",
+     "text": "Off the road and in the air the car is a real 3D body: it can slide down, tip, roll over and land on any side. R recovers it."
+    },
+    {
+     "kind": "",
+     "text": "Guardrails let the car slide along and release it. Grass, mud, sand and snow grip clearly less than asphalt."
+    },
+    {
+     "kind": "",
+     "text": "The chase camera keeps its own height and angle, and stays out of walls and hills."
+    },
+    {
+     "kind": "",
+     "text": "Road joints: steps at junctions are gone or far smaller across the whole country."
+    },
+    {
+     "kind": "",
+     "text": "Traffic has engine sounds, tire noise, horns and crash sounds, placed around the player, with its own volume."
+    }
+   ]
+  }
+ ],
+ "known": [
+  "In races an opponent sometimes crashes and falls far behind.",
+  "This is a preview. Progress is stored only in this browser, so export your save now and then.",
+  "The full picture needs a fast computer. On a slow one choose Low or Potato in Settings, Graphics. Short stutters are still possible in towns and at high speed.",
+  "In a few places trees, stones or the edge of a road do not fit the ground. Press R if the car gets stuck.",
+  "The first start can take half a minute while the browser prepares the graphics. Later starts are faster.",
+  "Menu music and radio are streamed from other sites and need the internet. Switch the menu music off in Settings, Audio if you do not want that.",
+  "Vehicles that share an engine recording sound alike.",
+  "Extreme and Cinematic need a strong graphics card. While driving fast they also need a strong processor.",
+  "Career cars have no interior yet, so they have no cockpit view.",
+  "Some older objects such as boats, containers and lamps do not match the quality of the rest yet.",
+  "The game is in English only for now.",
+  "Not tested yet: phones, Safari on real devices, controllers, Windows graphics cards with this version, Xbox."
+ ]
+}
